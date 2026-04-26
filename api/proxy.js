@@ -3,7 +3,7 @@ const https = require('https');
 const { pipeline } = require('stream');
 
 const VPS_HOST = process.env.VPS_HOST || '185.181.200.92';
-const VPS_PORT = parseInt(process.env.VPS_PORT || '8443', 10);
+const VPS_PORT = parseInt(process.env.VPS_PORT || '80', 10);
 const VPS_HTTPS = (process.env.VPS_HTTPS || 'false') === 'true';
 
 const HTTP_AGENT = new http.Agent({ keepAlive: true, maxSockets: 100 });
